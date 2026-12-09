@@ -1,7 +1,7 @@
 # Python-
-Python programming projects completed during the course of my HDIP in Computer Science at UCC.
+Python programming projects completed during the course of my HDIP in Computer Science (Applied Computing Technology) at UCC.
 
-This repository contains all of the coursework completed during the course of my Programming & Problem Solving module which was a major part of my Higher Diploma in Computer Science at UCC.
+This repository contains all of the coursework completed during the course of my Programming & Problem Solving module which was a major part of my Higher Diploma in Computer Science (Applied Computing Technology) at UCC.
 During this module we were tasked with solving problems set by our lecturer each week using the python tools we had learned during the module such as lists, dictionaries, loops, slicing, list indexing, recursion etc.
 
 For the final lab of the year (Lab K), we had to come up with our own problem statement and solution and also provide a settings file which documented what outputs should be obtained for certain inputs.
